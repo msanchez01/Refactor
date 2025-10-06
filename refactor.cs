@@ -5,7 +5,6 @@ using System.Collections.Generic;
 namespace RefactoringInterview
 {
     // This is a simplified version of a real production class
-    // The candidate should identify issues and propose refactoring solutions
     public class PaymentHelper
     {
         public const string AssistantPolicyShared = "shared";
